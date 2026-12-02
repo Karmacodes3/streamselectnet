@@ -2,7 +2,7 @@
 
 **Streaming recurrent networks for early-exit raw-signal classification in nanopore selective sequencing**
 
-StreamSelectNet classifies Oxford Nanopore reads directly from their raw current signal, *while the read is still being sequenced*, so that unwanted reads can be ejected early (selective sequencing / adaptive sampling). Unlike fixed-window CNN classifiers such as SquiggleNet and DeepSelectNet, it is a **causal, streaming GRU** that produces a decision after every 2 ms of signal and stops as soon as it is confident (**early exit**). One model therefore serves every decision time.
+StreamSelectNet classifies Oxford Nanopore reads directly from their raw current signal, *while the read is still being sequenced*, so that unwanted reads can be ejected early (selective sequencing / adaptive sampling). It is a **causal, streaming GRU** that produces a decision after every 2 ms of signal and stops as soon as it is confident (**early exit**). One model therefore serves every decision time.
 
 ![Accuracy vs signal used](figures/accuracy_vs_signal.png)
 
