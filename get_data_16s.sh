@@ -1,15 +1,4 @@
-#!/usr/bin/env bash
-# Download raw signal + per-read species labels from ONT Open Data
-# zymo_16s_2025.09 (ZymoBIOMICS mock communities, 16S/ITS amplicons, R10.4.1).
-#
-# Train and test come from two DIFFERENT flow cells of the same community:
-#   MSplus : train FBB32095 (tech_rep2), test FBC68936 (tech_rep1)
-#   gutMock: train FBB38036 (tech_rep1), test FBC30060 (tech_rep2)
-# Labels come from ONT's own Emu analysis, so no basecalling is needed.
-#
-# Needs: aws CLI (pip install awscli), python3.  ~8-9 GB disk per sample.
-# Usage:  bash get_data_16s.sh            (MSplus, default)
-#         SAMPLE=gutMock bash get_data_16s.sh
+
 
 set -euo pipefail
 SAMPLE=${SAMPLE:-MSplus}
