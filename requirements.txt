@@ -1,0 +1,6 @@
+torch>=2.0
+numpy
+pod5
+awscli
+matplotlib
+pysam    # only needed for make_labels.py

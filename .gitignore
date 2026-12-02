@@ -1,0 +1,24 @@
+# sequencing data (large; re-download with get_data_16s.sh)
+data/
+*.pod5
+*.fast5
+*.blow5
+*.bam
+*.bai
+
+# environments and tools
+venv/
+.venv/
+dorado-*/
+*.tar.gz
+__pycache__/
+*.pyc
+
+# trained weights and logs (results.json files are kept)
+*.pt
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
