@@ -1,22 +1,3 @@
-"""DeepSelectNet-style CNN baseline, ported from the authors' Keras code
-(github.com/AnjanaSenanayake/DeepSelectNet, core/ResNet.py) to PyTorch.
-
-Faithful to the original:
-  * Conv1D(20, k=19, stride 3, causal) + BN + ReLU + MaxPool(2)
-  * 4 stages with 20 / 30 / 45 / 67 filters, 2 blocks each, strides 1/2/2/2,
-    including the original's extra strided 1x1 "downsample" conv on the main
-    path (the Keras code has no residual addition despite the name "ResNet")
-  * dropout 0.1 between stages, flatten (no global pooling) -> dense
-  * Adam with default learning rate (1e-3), cross-entropy loss
-Differences (stated so the comparison is clear):
-  * same preprocessing as StreamSelectNet (median/MAD normalisation with
-    clipping), so the comparison isolates the architecture
-  * the original's Gaussian-noise batch augmentation is not reproduced
-  * window length is a parameter: the paper used 3000 samples at 4 kHz
-    (0.75 s); here 0.75 s at 5 kHz = 3750 samples
-Because it flattens a fixed-size feature map, the CNN only works on its
-training window length: each signal budget needs its own trained model.
-"""
 from __future__ import annotations
 
 import torch
