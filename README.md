@@ -45,7 +45,7 @@ python -c "import torch; print('GPU:', torch.cuda.is_available())"
 
 An NVIDIA GPU is optional (the code uses it automatically); everything also runs on CPU, more slowly.
 
-## Data (public, no account needed)
+## Data 
 
 ```bash
 bash get_data_16s.sh          # ~8 GB: two POD5 files (train / test flow cells) + Emu labels
